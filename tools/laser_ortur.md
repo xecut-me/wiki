@@ -16,7 +16,7 @@ https://orturtech.com/pages/olm2-s2-support
 
 Модель головы:LU2-4-SF-YRR (Short focus)
 https://www.orturlaser.com/products/ortur-5w-laser-module-lu2-4-sf
-- 405 нм
+- 450 ± 5 нм
 - 5500 мВт
 - Размер точки: 0.12 x 0.15 mm
 - Фиксированный фокус
@@ -33,3 +33,9 @@ https://www.orturlaser.com/products/ortur-5w-laser-module-lu2-4-sf
 # Что нельзя резать
 1) Металлы. Особенно медь. Медь отражает луч и может повредить голову. Не засовывай медь под лазер если не понимаешь что делаешь!
 2) PVC и кожа, дубленая хромом. Потому что дым ядовит.
+
+## Rayforge и лейблы SIMBOL
+
+На ноутбуке **HP с наклейкой Laser** уже настроены Rayforge и подключение к этому станку.
+
+[Инструкция Rayforge, профиль станка и SVG для панели SIMBOL 4 × 4](/Tools/Laser_Ortur/Rayforge).
